@@ -1,0 +1,401 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Portfolio of John Lester Barrogo – Web Developer & Designer" />
+  <title>John Lester Barrogo | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Animated backdrop + cursor glow -->
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
+  <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+
+  <!-- Preloader -->
+  <div class="preloader" id="preloader">
+    <div class="loader-text">JL<span>.</span></div>
+    <div class="loader-bar"><div class="loader-fill"></div></div>
+  </div>
+
+  <!-- Custom cursor + scroll progress -->
+  <div class="cursor-dot" id="cursorDot"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- Navigation -->
+  <header class="nav" id="nav">
+    <a href="#home" class="logo">JL<span>.</span></a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#journey">Journey</a>
+      <a href="#certificates">Certificates</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <span class="sun">☀</span><span class="moon">☾</span>
+      </button>
+      <button class="burger" id="burger" aria-label="Open menu"><span></span><span></span><span></span></button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <canvas id="particles"></canvas>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <span class="float-sym s1" data-depth="30" aria-hidden="true">&lt;/&gt;</span>
+    <span class="float-sym s2" data-depth="-24" aria-hidden="true">{ }</span>
+    <span class="float-sym s3" data-depth="40" aria-hidden="true">;</span>
+    <span class="float-sym s4" data-depth="-36" aria-hidden="true">( )</span>
+    <span class="float-sym s5" data-depth="22" aria-hidden="true">#</span>
+    <span class="float-sym s6" data-depth="-30" aria-hidden="true">=&gt;</span>
+    <div class="hero-content">
+      <div class="hero-photo reveal">
+        <span class="spin-ring"></span>
+        <img src="profile.jpeg" alt="John Lester Barrogo" onerror="this.closest('.hero-photo').remove()" />
+      </div>
+      <p class="eyebrow reveal">👋 Hello, I'm</p>
+      <h1 class="hero-title reveal"><span class="split">John Lester Barrogo</span></h1>
+      <h2 class="hero-sub reveal">I'm a <span id="typed"></span><span class="caret">|</span></h2>
+      <p class="hero-desc reveal">I build fast, accessible and beautiful websites with a love for clean code and playful interaction.</p>
+      <div class="hero-buttons reveal">
+        <a href="#projects" class="btn btn-primary magnetic">View My Work</a>
+        <a href="#contact" class="btn btn-ghost magnetic">Let's Talk</a>
+      </div>
+    </div>
+    <a href="#about" class="scroll-hint" aria-label="Scroll down"><span></span></a>
+  </section>
+
+  <!-- Infinite scrolling skills ticker -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>HTML5</span><span>Python</span><span>JavaScript</span><span>C</span><span>PHP / MySQL</span><span>Git</span><span>GitHub</span><span>Responsive Design</span><span>Accessibility</span><span>REST APIs</span><span>Node.js</span><span>Tailwind</span><span>Bootstrap</span><span>HTML5</span><span>Python</span><span>JavaScript</span><span>C</span><span>PHP / MySQL</span><span>Git</span><span>GitHub</span><span>Responsive Design</span><span>Accessibility</span><span>REST APIs</span><span>Node.js</span><span>Tailwind</span><span>Bootstrap</span>    </div>
+  </div>
+
+  <!-- About -->
+  <section class="section" id="about">
+    <div class="container about-grid">
+      <div class="about-visual reveal-left">
+        <div class="avatar-frame tilt">
+          <div class="avatar">
+            <span class="avatar-initials">JL</span>
+            <img class="avatar-img" src="profile.jpeg" alt="Photo of John Lester Barrogo" onerror="this.remove()" />
+          </div>
+          <div class="orbit orbit-1"></div>
+          <div class="orbit orbit-2"></div>
+          <span class="badge-float b1">🎓 BSIT</span>
+          <span class="badge-float b2">💻 Developer</span>
+          <span class="badge-float b3">🌐 Networking</span>
+        </div>
+      </div>
+      <div class="about-text reveal-right">
+        <p class="section-tag">About Me</p>
+        <h2 class="section-title">Turning ideas into <span class="gradient-text">interactive experiences</span></h2>
+        <p>I am a third-year Bachelor of Science in Information Technology (BSIT) student at La Consolacion College Tanauan. I am passionate about technology, programming, and learning new skills that can help me grow both personally and professionally. I have experience working with programming languages such as C, C++, Python, and PHP, as well as developing web-based applications and database systems.</p>
+        <p>As an IT student, I enjoy exploring new technologies, solving problems, and creating systems that can provide practical solutions to real-world challenges. I am a motivated and responsible individual who is willing to learn, improve my skills, and gain valuable experience. My goal is to become a successful IT professional and use my knowledge and creativity to contribute to the technology industry.</p>
+        <div class="stats">
+          <div class="stat"><span class="count" data-target="4">0</span>+<p>Projects</p></div>
+          <div class="stat"><span class="count" data-target="3">0</span>+<p>Years Learning</p></div>
+          <div class="stat"><span class="count" data-target="6">0</span><p>Certificates</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section alt" id="skills">
+    <div class="container">
+      <p class="section-tag center reveal">My Skills</p>
+      <h2 class="section-title center reveal">What I <span class="gradient-text">work with</span></h2>
+      <div class="skills-grid">
+                <div class="skill reveal">
+          <div class="skill-head"><span>HTML5</span><span>95%</span></div>
+          <div class="bar"><div class="fill" data-width="95"></div></div>
+        </div>
+                <div class="skill reveal">
+          <div class="skill-head"><span>Python</span><span>90%</span></div>
+          <div class="bar"><div class="fill" data-width="90"></div></div>
+        </div>
+                <div class="skill reveal">
+          <div class="skill-head"><span>JavaScript</span><span>82%</span></div>
+          <div class="bar"><div class="fill" data-width="82"></div></div>
+        </div>
+                <div class="skill reveal">
+          <div class="skill-head"><span>C</span><span>70%</span></div>
+          <div class="bar"><div class="fill" data-width="70"></div></div>
+        </div>
+                <div class="skill reveal">
+          <div class="skill-head"><span>PHP / MySQL</span><span>68%</span></div>
+          <div class="bar"><div class="fill" data-width="68"></div></div>
+        </div>
+              </div>
+      <div class="chips reveal">
+        <span>Git</span><span>GitHub</span><span>Responsive Design</span><span>Accessibility</span><span>REST APIs</span><span>Node.js</span><span>Tailwind</span><span>Bootstrap</span>      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <div class="container">
+      <p class="section-tag center reveal">Portfolio</p>
+      <h2 class="section-title center reveal">Featured <span class="gradient-text">Projects</span></h2>
+      <div class="filters reveal">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="web">Web</button>
+        <button class="filter" data-filter="ui">UI / UX</button>
+        <button class="filter" data-filter="app">Apps</button>
+      </div>
+      <div class="project-grid" id="projectGrid">
+                <article class="card tilt" style="position:relative"
+                 data-cat="web"
+                 data-title="Online Bookstore"
+                 data-desc="A full e-commerce site with cart, search and checkout flow built with HTML, CSS, JavaScript and PHP."
+                 data-tech="HTML · CSS · JS · PHP"
+                 data-live="projects/online-bookstore/index.php">
+                    <a class="card-link" href="projects/online-bookstore/index.php" target="_blank" rel="noopener"
+             aria-label="Open Online Bookstore" style="position:absolute;inset:0;z-index:5"></a>
+                    <div class="card-img g1"><span>📚</span></div>
+          <div class="card-body">
+            <h3>Online Bookstore</h3>
+            <p>E-commerce website with cart &amp; checkout.</p>
+            <div class="tags"><span>HTML</span><span>PHP</span></div>
+          </div>
+        </article>
+                <article class="card tilt" style="position:relative"
+                 data-cat="app"
+                 data-title="Attendance and Payroll"
+                 data-desc="A system that records employee attendance and computes payroll, built with PHP and MySQL."
+                 data-tech="PHP · MySQL"
+                 data-live="projects/attendance-payroll/index.php">
+                    <a class="card-link" href="projects/attendance-payroll/index.php" target="_blank" rel="noopener"
+             aria-label="Open Attendance and Payroll" style="position:absolute;inset:0;z-index:5"></a>
+                    <div class="card-img g2"><span>✅</span></div>
+          <div class="card-body">
+            <h3>Attendance and Payroll</h3>
+            <p>Attendance tracking and payroll system.</p>
+            <div class="tags"><span>PHP</span><span>MySQL</span></div>
+          </div>
+        </article>
+                <article class="card tilt" style="position:relative"
+                 data-cat="app"
+                 data-title="Inventory Management System"
+                 data-desc="An inventory system for tracking items, stock levels and suppliers, with a clean dashboard."
+                 data-tech="PHP · MySQL · Bootstrap"
+                 data-live="projects/inventory/index.php">
+                    <a class="card-link" href="projects/inventory/index.php" target="_blank" rel="noopener"
+             aria-label="Open Inventory Management System" style="position:absolute;inset:0;z-index:5"></a>
+                    <div class="card-img g3"><span>📦</span></div>
+          <div class="card-body">
+            <h3>Inventory Management System</h3>
+            <p>Track stock, items and suppliers.</p>
+            <div class="tags"><span>PHP</span><span>MySQL</span></div>
+          </div>
+        </article>
+                <article class="card tilt" style="position:relative"
+                 data-cat="app"
+                 data-title="Registrar"
+                 data-desc="A ticketing system with login, getting records and announcements, backed by MySQL."
+                 data-tech="PHP · MySQL · Bootstrap"
+                 data-live="https://salrc-lcct.42web.io/">
+                    <a class="card-link" href="https://salrc-lcct.42web.io/" target="_blank" rel="noopener"
+             aria-label="Open Registrar" style="position:absolute;inset:0;z-index:5"></a>
+                    <div class="card-img g5"><span>🎓</span></div>
+          <div class="card-body">
+            <h3>Registrar</h3>
+            <p>Ticketing system.</p>
+            <div class="tags"><span>PHP</span><span>MySQL</span></div>
+          </div>
+        </article>
+              </div>
+    </div>
+  </section>
+
+  <!-- Journey / timeline -->
+  <section class="section alt" id="journey">
+    <div class="container">
+      <p class="section-tag center reveal">My Journey</p>
+      <h2 class="section-title center reveal">Education & <span class="gradient-text">Experience</span></h2>
+      <div class="timeline">
+                <div class="t-item reveal-left">
+          <div class="t-dot"></div>
+          <div class="t-card"><span class="t-date">2027-2028</span><h3>4TH YEAR</h3><p>COMING SOON.</p></div>
+        </div>
+                <div class="t-item reveal-right">
+          <div class="t-dot"></div>
+          <div class="t-card"><span class="t-date">2026-2027</span><h3>3RD YEAR</h3><p>Built small business websites and landing pages for local clients.</p></div>
+        </div>
+                <div class="t-item reveal-left">
+          <div class="t-dot"></div>
+          <div class="t-card"><span class="t-date">2025-2026</span><h3>2ND YEAR</h3><p>Focus on networking, software engineering and the subject of human interaction.</p></div>
+        </div>
+                <div class="t-item reveal-right">
+          <div class="t-dot"></div>
+          <div class="t-card"><span class="t-date">2024-2025</span><h3>1ST YEAR</h3><p>Wrote my first C program and got hooked.</p></div>
+        </div>
+              </div>
+    </div>
+  </section>
+
+  <!-- Certifications (each one links to your Credly profile) -->
+  <section class="section" id="certificates">
+    <div class="container">
+      <p class="section-tag center reveal">Achievements</p>
+      <h2 class="section-title center reveal">Licenses & <span class="gradient-text">Certifications</span></h2>
+      <div class="cert-grid">
+                <article class="cert tilt reveal" tabindex="0" role="button"
+                 aria-label="View certificate: Networking Basics"
+                 data-title="Networking Basics" data-issuer="Cisco"
+                 data-img="certs/cert1.jpg" data-link="https://www.credly.com/users/john-lester-barrogo/badges">
+          <div class="cert-icon">🏅</div>
+          <div class="cert-info">
+            <span class="cert-date">Issued Apr 8, 2026</span>
+            <h3>Networking Basics</h3>
+            <p class="cert-issuer">Cisco</p>
+            <span class="cert-hint">🔍 Click to view certificate</span>
+          </div>
+        </article>
+                <article class="cert tilt reveal" tabindex="0" role="button"
+                 aria-label="View certificate: Network Addressing and Basic Troubleshooting"
+                 data-title="Network Addressing and Basic Troubleshooting" data-issuer="Cisco"
+                 data-img="certs/cert2.jpg" data-link="https://www.credly.com/users/john-lester-barrogo/badges">
+          <div class="cert-icon">💻</div>
+          <div class="cert-info">
+            <span class="cert-date">Issued Apr 13, 2026</span>
+            <h3>Network Addressing and Basic Troubleshooting</h3>
+            <p class="cert-issuer">Cisco</p>
+            <span class="cert-hint">🔍 Click to view certificate</span>
+          </div>
+        </article>
+                <article class="cert tilt reveal" tabindex="0" role="button"
+                 aria-label="View certificate: Networking Devices and Initial Configuration"
+                 data-title="Networking Devices and Initial Configuration" data-issuer="Cisco"
+                 data-img="certs/cert3.jpg" data-link="https://www.credly.com/users/john-lester-barrogo/badges">
+          <div class="cert-icon">🌐</div>
+          <div class="cert-info">
+            <span class="cert-date">Issued Apr 12, 2026</span>
+            <h3>Networking Devices and Initial Configuration</h3>
+            <p class="cert-issuer">Cisco</p>
+            <span class="cert-hint">🔍 Click to view certificate</span>
+          </div>
+        </article>
+                <article class="cert tilt reveal" tabindex="0" role="button"
+                 aria-label="View certificate: Network Support and Security"
+                 data-title="Network Support and Security" data-issuer="Cisco"
+                 data-img="certs/cert4.jpg" data-link="https://www.credly.com/users/john-lester-barrogo/badges">
+          <div class="cert-icon">🛡️</div>
+          <div class="cert-info">
+            <span class="cert-date">Issued Apr 20, 2026</span>
+            <h3>Network Support and Security</h3>
+            <p class="cert-issuer">Cisco</p>
+            <span class="cert-hint">🔍 Click to view certificate</span>
+          </div>
+        </article>
+                <article class="cert tilt reveal" tabindex="0" role="button"
+                 aria-label="View certificate: HTML Essentials"
+                 data-title="HTML Essentials" data-issuer="Cisco"
+                 data-img="certs/cert5.jpg" data-link="https://www.credly.com/users/john-lester-barrogo/badges">
+          <div class="cert-icon">🎓</div>
+          <div class="cert-info">
+            <span class="cert-date">Issued Aug 12, 2026</span>
+            <h3>HTML Essentials</h3>
+            <p class="cert-issuer">Cisco</p>
+            <span class="cert-hint">🔍 Click to view certificate</span>
+          </div>
+        </article>
+                <article class="cert tilt reveal" tabindex="0" role="button"
+                 aria-label="View certificate: New Certificate (edit this title)"
+                 data-title="New Certificate (edit this title)" data-issuer="Cisco"
+                 data-img="certs/cert6.jpg" data-link="https://www.credly.com/users/john-lester-barrogo/badges">
+          <div class="cert-icon">🧠</div>
+          <div class="cert-info">
+            <span class="cert-date">Issued 2026</span>
+            <h3>New Certificate (edit this title)</h3>
+            <p class="cert-issuer">Cisco</p>
+            <span class="cert-hint">🔍 Click to view certificate</span>
+          </div>
+        </article>
+              </div>
+      <div class="center reveal" style="margin-top:40px">
+        <a href="https://www.credly.com/users/john-lester-barrogo/badges" class="btn btn-ghost" target="_blank" rel="noopener">See all on my Credly profile</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section alt" id="contact">
+    <div class="container contact-grid">
+      <div class="reveal-left">
+        <p class="section-tag">Contact</p>
+        <h2 class="section-title">Let's build something <span class="gradient-text">together</span></h2>
+        <p>Have a project, an opportunity or just want to say hi? Fill out the form and I'll get back to you.</p>
+        <ul class="contact-list">
+          <li>📧 <a href="mailto:microsoftryzen08@gmail.com">microsoftryzen08@gmail.com</a></li>
+          <li>📍 Philippines</li>
+          <li>💼 <a href="https://www.linkedin.com/in/john-lester-barrogo-59615a447/" target="_blank" rel="noopener">https://www.linkedin.com/in/john-lester-barrogo-59615a447/</a></li>
+          <li>🐙 <a href="https://github.com/Hayup1010/" target="_blank" rel="noopener">https://github.com/Hayup1010/</a></li>
+        </ul>
+      </div>
+      <form class="form reveal-right" id="contactForm" method="post" action="mailto:microsoftryzen08@gmail.com?subject=Portfolio%20message" enctype="text/plain" novalidate>
+        <div class="field"><input type="text" id="name" name="name" placeholder=" " required /><label for="name">Your Name</label><small class="error"></small></div>
+        <div class="field"><input type="email" id="email" name="email" placeholder=" " required /><label for="email">Your Email</label><small class="error"></small></div>
+        <div class="field"><textarea id="message" name="message" rows="5" placeholder=" " required></textarea><label for="message">Your Message</label><small class="error"></small></div>
+        <button type="submit" name="send" class="btn btn-primary magnetic">Send Message</button>
+        <p class="form-success" id="formSuccess">✅ Your email app should open with the message ready to send.</p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>© <span id="year">2026</span> John Lester Barrogo. Designed & coded with ♥ for Web Technologies.</p>
+    <div class="socials">
+      <a href="https://github.com/Hayup1010/" target="_blank" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/john-lester-barrogo-59615a447/" target="_blank" rel="noopener">LinkedIn</a>
+      <a href="https://www.credly.com/users/john-lester-barrogo/badges" target="_blank" rel="noopener">Credly</a>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Back to top">↑</button>
+
+  <!-- Project modal (shown only when a project has no live link) -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box">
+      <button class="modal-close" id="modalClose" aria-label="Close">×</button>
+      <div class="modal-img" id="modalImg"></div>
+      <h3 id="modalTitle"></h3>
+      <p class="modal-tech" id="modalTech"></p>
+      <p id="modalDesc"></p>
+      <div class="modal-actions">
+        <a href="#" class="btn btn-primary" id="modalLive" target="_blank" rel="noopener">Live Demo</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Certificate image viewer -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <div class="lightbox-box" role="dialog" aria-modal="true" aria-labelledby="lbTitle">
+      <button class="lightbox-close" id="lightboxClose" aria-label="Close">×</button>
+      <h3 id="lbTitle"></h3>
+      <p class="lb-issuer" id="lbIssuer"></p>
+      <div class="lb-imgwrap">
+        <img id="lbImg" alt="" />
+        <p class="lb-missing" id="lbMissing">Certificate image not found yet.<br><small id="lbPath"></small></p>
+      </div>
+      <div class="lb-actions">
+        <a href="#" class="btn btn-primary" id="lbCredly" target="_blank" rel="noopener">View on Credly</a>
+        <a href="#" class="btn btn-ghost" id="lbOpen" target="_blank" rel="noopener">Open full size</a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
